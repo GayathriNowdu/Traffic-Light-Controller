@@ -11,6 +11,7 @@ Design and simulate a four-way traffic light controller using a finite state mac
 ## FSM Design
 
 The controller uses four states:
+Divide them into four phases:
 
 | State | North/South | East/West |
 |---|---|---|
