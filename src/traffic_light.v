@@ -48,7 +48,7 @@ module traffic_light (
 
     // Timer
     always @(*) begin
-        if (count == state_limit - 1)   // Check whether the required count is reached
+        if (count == state_limit - 1)   // Check whether the required count is reached,cause it will start from 0,for 10(0 to 9)
             timer_done = 1'b1;          // Timer completed
         else
             timer_done = 1'b0;          // Timer is still running
